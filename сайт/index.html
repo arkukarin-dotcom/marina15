@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Марина 15 🎂</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Montserrat',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+.hidden{
+display:none;
+}
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:40px 20px;
+position:relative;
+}
+
+section::after{
+content:'';
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+height:150px;
+background:linear-gradient(
+to bottom,
+transparent,
+rgba(0,0,0,0.6)
+);
+pointer-events:none;
+}
+
+.start-screen{
+position:fixed;
+inset:0;
+background:#050505;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+z-index:9999;
+text-align:center;
+}
+
+.start-screen h1{
+font-size:38px;
+margin-bottom:20px;
+padding:0 15px;
+line-height:1.2;
+word-break:break-word;
+}
+
+.start-screen p{
+opacity:.7;
+margin-bottom:30px;
+}
+
+.open-btn{
+padding:18px 40px;
+border:none;
+border-radius:20px;
+font-size:20px;
+font-weight:700;
+cursor:pointer;
+}
+
+.hero{
+text-align:center;
+background:radial-gradient(circle,#222,#050505);
+}
+
+.hero h1{
+font-size:60px;
+font-weight:900;
+}
+
+.hero p{
+margin-top:20px;
+font-size:22px;
+opacity:.8;
+}
+
+.card{
+width:90%;
+max-width:900px;
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.1);
+backdrop-filter:blur(20px);
+padding:35px;
+border-radius:30px;
+margin:30px 0;
+}
+
+.title{
+font-size:40px;
+font-weight:800;
+margin-bottom:20px;
+text-align:center;
+}
+
+.text{
+font-size:22px;
+line-height:1.7;
+text-align:center;
+}
+
+.shrek-block{
+position:relative;
+max-width:700px;
+margin:auto;
+}
+
+.shrek-photo{
+width:100%;
+border-radius:30px;
+display:block;
+}
+
+.meme{
+position:absolute;
+font-size:70px;
+font-weight:900;
+animation:float 2s ease-in-out infinite,
+glow 3s infinite;
+}
+
+.meme1{
+top:-40px;
+left:-40px;
+}
+
+.meme2{
+top:-40px;
+right:-40px;
+animation-delay:1s;
+}
+
+.meme3{
+bottom:-40px;
+left:-40px;
+animation-delay:.5s;
+}
+
+.meme4{
+bottom:-40px;
+right:-40px;
+animation-delay:1.5s;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-25px);}
+100%{transform:translateY(0);}
+}
+
+@keyframes glow{
+0%{color:#ff4dff;}
+33%{color:#00ffff;}
+66%{color:#ffee00;}
+100%{color:#ff4dff;}
+}
+
+img{
+max-width:100%;
+border-radius:25px;
+}
+
+@media(max-width:700px){
+
+.hero h1{
+font-size:42px;
+}
+
+.title{
+font-size:28px;
+}
+
+.text{
+font-size:18px;
+}
+
+.meme{
+font-size:45px;
+}
+
+}
+
+.reveal{
+opacity:0;
+transform:translateY(80px);
+transition:all 1s ease;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+
+<style id="marina-upgrade">
+.cert-frame{border:4px solid gold;padding:20px;border-radius:20px;box-shadow:0 0 20px rgba(255,215,0,.5)}
+.stars-bg{position:fixed;inset:0;pointer-events:none;z-index:-1}
+.star{position:absolute;width:2px;height:2px;background:white;opacity:.5;animation:twinkle 4s infinite}
+@keyframes twinkle{50%{opacity:1}}
+</style>
+
+
+<style>
+.progress-box{position:fixed;top:10px;left:10px;width:220px;z-index:9998}
+.progress-track{height:10px;background:#222;border-radius:10px;overflow:hidden}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#00ff88,#00ffff);transition:width .2s}
+.babka-box{position:fixed;top:10px;right:10px;background:rgba(0,0,0,.75);padding:10px 14px;border-radius:12px;z-index:9998;text-align:center}
+.notify{position:fixed;top:-120px;left:50%;transform:translateX(-50%);background:#1f1f1f;padding:12px 18px;border-radius:16px;z-index:10000;transition:.5s}
+.notify.show{top:10px}
+.cert-frame{border:4px solid gold!important;padding:25px!important}
+</style>
+
+
+<style id="start-screen-upgrade">
+.bg-blobs{
+position:absolute;
+inset:0;
+overflow:hidden;
+pointer-events:none;
+}
+.blob{
+position:absolute;
+width:500px;
+height:500px;
+border-radius:50%;
+filter:blur(120px);
+opacity:.35;
+animation:blobMove 20s ease-in-out infinite alternate;
+}
+.blob1{background:#a855f7;top:-100px;left:-100px;}
+.blob2{background:#00d4ff;bottom:-150px;right:-100px;animation-delay:4s;}
+.blob3{background:#ff4fd8;top:40%;left:60%;animation-delay:8s;}
+.blob4{background:#ffd54f;bottom:10%;left:15%;animation-delay:12s;}
+.big-age{
+position:absolute;
+inset:0;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:min(70vw,700px);
+font-weight:900;
+color:white;
+opacity:.03;
+pointer-events:none;
+user-select:none;
+}
+.open-btn{
+animation:breathe 3s ease-in-out infinite;
+}
+@keyframes breathe{
+0%{transform:scale(1);}
+50%{transform:scale(1.05);}
+100%{transform:scale(1);}
+}
+@keyframes blobMove{
+from{transform:translate(0,0) scale(1);}
+to{transform:translate(80px,-50px) scale(1.15);}
+}
+</style>
+
+
+<style id="shrek-achievement-upgrade">
+.secret-overlay{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.82);
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:20000;
+opacity:0;
+pointer-events:none;
+transition:.6s;
+}
+.secret-overlay.show{
+opacity:1;
+pointer-events:auto;
+}
+.secret-card{
+max-width:720px;
+width:92%;
+background:linear-gradient(180deg,#171717,#090909);
+border:2px solid gold;
+border-radius:28px;
+padding:45px 35px;
+text-align:center;
+box-shadow:0 0 45px rgba(255,215,0,.45);
+transform:scale(.85);
+transition:.5s;
+}
+.secret-overlay.show .secret-card{transform:scale(1);}
+</style>
+
+</head>
+<body>
+
+<div class="progress-box"><div class="progress-track"><div id="progressFill" class="progress-fill"></div></div></div>
+<div class="babka-box"><div id="babkaPercent">0%</div><small id="babkaText">Пока всё нормально</small></div>
+<div id="notify" class="notify">🏆</div>
+
+
+<div class="start-screen" id="start">
+
+<div class="bg-blobs">
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+<div class="blob blob3"></div>
+<div class="blob blob4"></div>
+</div>
+
+<div class="big-age">15</div>
+
+<h1>🎂 Непрочитанное поздравление</h1>
+
+<p>Для Марины</p>
+
+<button class="open-btn" onclick="startSite()">
+ОТКРЫТЬ
+</button>
+
+</div>
+
+
+<div id="secretOverlay" class="secret-overlay">
+<div class="secret-card">
+<div style="font-size:42px;font-weight:900;margin-bottom:22px">🏆 ДОСТИЖЕНИЕ ОТКРЫТО</div>
+<div style="font-size:28px;line-height:1.6">
+Профессиональный тыкатель Шрека
+<br><br>
+Награда:<br>
+<b>+67 уважения от болота</b>
+</div>
+</div>
+</div>
+
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="smsSound" preload="auto">
+<source src="sms.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="ringtone" preload="auto" loop>
+<source src="zvonok.mp3" type="audio/mpeg">
+</audio>
+
+<section class="hero">
+
+<h1>Марина 🎉</h1>
+
+<p>Добро пожаловать в 15 лет</p>
+
+</section>
+<section>
+
+<div class="card">
+
+<div class="title">
+Шрек приехал лично 🎂
+</div>
+
+<div class="shrek-block">
+
+<div class="meme meme1">67</div>
+<div class="meme meme2">67</div>
+
+<img src="shrek.jpg" class="shrek-photo">
+
+<div style="opacity:.4;font-size:14px;text-align:center;margin-top:15px">
+🥒 Шрек явно что-то скрывает...
+</div>
+
+<div class="meme meme3">67</div>
+<div class="meme meme4">67</div>
+
+</div>
+
+<div class="text" style="margin-top:30px;">
+чтобы поздравить тебя
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<div class="title">
+Теперь и тебе 15 🎉
+</div>
+
+<div class="text">
+
+Вике уже было 15 в январе.<br><br>
+
+Мне — в мае.<br><br>
+
+И вот настала твоя очередь 👉
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<div class="title">
+Процесс уже запущен 💀
+</div>
+
+<img src="marina-old.jpg">
+
+<div class="text" style="margin-top:25px;">
+
+Система обновлена до версии<br>
+
+Марина 15.0
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<div class="title">
+Анекдоты за 300
+</div>
+
+<div class="text">
+
+— Дед, ты сегодня вечером дома или, может, уйдешь куда-нибудь?<br><br>
+
+— А что?<br><br>
+
+— Да ко мне сегодня девушка придет в гости…<br><br>
+
+— А у нее нет симпатичной подруги лет семидесяти?
+
+</div>
+
+<br>
+
+<div style="text-align:center;">
+<button onclick="babka()"
+style="
+padding:15px 30px;
+border:none;
+border-radius:20px;
+font-size:18px;
+cursor:pointer;
+font-weight:700;
+">
+Посмеяться
+</button>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<div class="title">
+Официальная статистика
+</div>
+
+<div class="text">
+
+Возраст: 15 🎂<br><br>
+
+Настроение: 🎉<br><br>
+
+Уровень бабки: 67% 💀<br><br>
+
+Вероятность смотреть сериалы по России 1:
+99%
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<div class="title">
+💸 Небольшая формальность
+</div>
+
+<div id="giftText" class="text">
+
+Ну а чтобы купить тебе подарок,
+нужны деньги.<br><br>
+
+Поэтому можешь закинуть пару миллионов на номер:<br><br>
+
+<b>+7 987 926-73-50</b><br><br>
+
+Всё официально. 😌
+
+</div>
+
+<br>
+
+<div style="text-align:center;">
+
+<button
+id="giftBtn"
+onclick="giftQuest()"
+style="
+padding:15px 30px;
+border:none;
+border-radius:20px;
+font-size:18px;
+cursor:pointer;
+font-weight:700;
+">
+Не хочу
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section><div class="card"><div class="title">📞 Срочный звонок</div><div class="text">Тебе звонит Шрек</div><br><div style="text-align:center"><button onclick="phonePrank()" style="padding:15px 30px;border:none;border-radius:20px;font-size:18px;font-weight:700">📞 Взять трубку</button></div><div id="phoneResult" class="text hidden" style="margin-top:20px"></div></div></section>
+<section><div class="card cert-frame"><div class="title">🏆 СЕРТИФИКАТ</div><div class="text">👵 МАРИНА 👵<br><br>официально принята в Клуб Бабок за выдающиеся достижения в области мудрых советов, обсуждения скидок и рассказов о том, как раньше было лучше.<br><br>Подпись: Шрек 🥒<br>Председатель Болота</div></div></section>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+
+<script>
+
+function startSite(){
+
+document.getElementById("start").style.display="none";
+
+let music=document.getElementById("music");
+let sms=document.getElementById("smsSound");
+let notify=document.getElementById("notify");
+
+music.volume=1;
+music.currentTime=0;
+
+music.play().catch(()=>{});
+
+if(notify){
+
+notify.innerHTML="💌 Новое поздравление";
+notify.classList.add("show");
+
+music.volume=0.25;
+
+if(sms){
+
+sms.currentTime=0;
+
+sms.play().catch(()=>{});
+
+sms.onended=()=>{
+music.volume=1;
+};
+
+}
+
+setTimeout(()=>{
+notify.classList.remove("show");
+},4000);
+
+}
+
+confetti({
+particleCount:200,
+spread:120,
+origin:{y:0.6}
+});
+
+setTimeout(()=>{
+confetti({
+particleCount:250,
+spread:140,
+origin:{y:0.7}
+});
+},800);
+
+setTimeout(()=>{
+confetti({
+particleCount:250,
+spread:160,
+origin:{y:0.5}
+});
+},1600);
+
+setTimeout(()=>{
+confetti({
+particleCount:300,
+spread:180,
+origin:{y:0.6}
+});
+},2400);
+
+}
+
+function babka(){
+
+const n=document.getElementById("notify");
+
+if(n){
+
+n.innerHTML="👵 Марина получила +15 к уровню бабки";
+n.classList.add("show");
+
+setTimeout(()=>{
+n.classList.remove("show");
+},3000);
+
+}
+
+confetti({
+particleCount:100,
+spread:100
+});
+
+}
+
+let giftStep = 0;
+
+function giftQuest(){
+
+const text = document.getElementById('giftText');
+const btn = document.getElementById('giftBtn');
+
+giftStep++;
+
+if(giftStep === 1){
+
+text.innerHTML = `
+А подарок хочешь? 🎁
+`;
+
+btn.textContent = 'Конечно';
+
+}
+
+else if(giftStep === 2){
+
+text.innerHTML = `
+Тогда плати 💸
+`;
+
+btn.textContent = 'Не хочу';
+
+}
+
+else if(giftStep === 3){
+
+text.innerHTML = `
+Ладно.<br><br>
+Можешь не платить.
+`;
+
+btn.style.display = 'none';
+
+}
+
+}
+
+</script>
+
+
+
+<script>
+(function(){
+let displayed=0,target=0;
+const achievements=[
+{p:15,t:'🏆 Достижение: 15 лет'},
+{p:50,t:'🏆 Освоены анекдоты за 300'},
+{p:67,t:'🏆 Точка невозврата'},
+{p:100,t:'🏆 Легендарная бабка'}
+];
+let shown={};
+
+function fadeMusic(targetVolume){
+
+ const music=document.getElementById('music');
+ if(!music) return;
+
+ clearInterval(music.fadeInterval);
+
+ music.fadeInterval=setInterval(()=>{
+
+   const diff=targetVolume-music.volume;
+
+   if(Math.abs(diff)<0.03){
+      music.volume=targetVolume;
+      clearInterval(music.fadeInterval);
+      return;
+   }
+
+   music.volume+=diff*0.15;
+
+ },30);
+
+}
+
+function notifyEx(text){
+
+ let n=document.getElementById('notify');
+ if(!n) return;
+
+ n.innerHTML=text;
+ n.classList.add('show');
+
+ const music=document.getElementById('music');
+ const sms=document.getElementById('smsSound');
+
+ if(music && sms){
+
+   fadeMusic(0.25);
+
+   sms.currentTime=0;
+
+   sms.play().catch(()=>{});
+
+   sms.onended=()=>{
+      fadeMusic(1);
+   };
+
+ }
+
+ setTimeout(()=>n.classList.remove('show'),6000);
+}
+
+let lastCard = -1;
+
+setInterval(()=>{
+
+ const cards=document.querySelectorAll('.card');
+ let active=0;
+
+ cards.forEach((c,i)=>{
+
+   const r=c.getBoundingClientRect();
+
+   if(
+      r.top < window.innerHeight*0.6 &&
+      r.bottom > window.innerHeight*0.4
+   ){
+      active=i+1;
+   }
+
+ });
+
+ if(active>0){
+
+   target=Math.round(active/cards.length*100);
+
+   if(active !== lastCard){
+
+      lastCard = active;
+
+      achievements.forEach(a=>{
+
+         if(target >= a.p){
+            notifyEx(a.t);
+         }
+
+      });
+
+   }
+
+ }
+
+},60);
+
+setInterval(()=>{
+ if(displayed<target) displayed++;
+ else if(displayed>target) displayed--;
+ const p=document.getElementById('babkaPercent');
+ const f=document.getElementById('progressFill');
+ if(p) p.textContent=displayed+'%';
+ if(f) f.style.width=displayed+'%';
+ achievements.forEach(a=>{
+   if(displayed>=a.p && !shown[a.p]){
+      shown[a.p]=true;
+      notifyEx(a.t);
+   }
+ });
+},25);
+
+setInterval(()=>{
+ const msgs=[
+ '🥒 Шрек одобряет этот возраст',
+ '🥒 Болото довольно результатом',
+ '🥒 Шрек наблюдает'
+ ];
+ notifyEx(msgs[Math.floor(Math.random()*msgs.length)]);
+},30000);
+
+
+let shrekClicks=0;
+const shrek=document.querySelector('img');
+if(shrek){
+ shrek.addEventListener('click',()=>{
+   shrekClicks++;
+
+   const msgs={
+    1:'🥒 Шрек смотрит на тебя',
+    2:'🥒 Шрек заметил подозрительную активность',
+    3:'🥒 Шрек начинает нервничать',
+    4:'🥒 Последнее предупреждение'
+   };
+
+   if(msgs[shrekClicks]){
+      notifyEx(msgs[shrekClicks]);
+   }
+
+   if(shrekClicks===5){
+
+      notifyEx('🏆 Секретный режим Шрека активирован');
+
+      setTimeout(()=>{
+
+      const overlay=document.getElementById('secretOverlay');
+      document.body.style.overflow='hidden';
+
+      if(overlay){
+        overlay.classList.add('show');
+      }
+
+      if(typeof confetti!=="undefined"){
+        confetti({particleCount:320,spread:180});
+      }
+
+      setTimeout(()=>{
+
+      document.querySelectorAll('.meme').forEach(m=>m.style.animationDuration='0.7s');
+
+      const block=document.querySelector('.shrek-block');
+
+      if(block){
+        for(let i=0;i<12;i++){
+          const d=document.createElement('div');
+          d.className='meme';
+          d.textContent='67';
+          d.style.left=Math.random()*80+10+'%';
+          d.style.top=Math.random()*80+10+'%';
+          d.style.fontSize='55px';
+          d.style.animationDuration='0.7s';
+          block.appendChild(d);
+        }
+      }
+
+      },900);
+
+      setTimeout(()=>{
+
+      if(overlay){
+        overlay.classList.remove('show');
+      }
+
+      document.body.style.overflow='';
+
+      },8000);
+
+      },4000);
+
+   }
+ });
+}
+
+window.phonePrank=function(){
+
+
+const ringtone=document.getElementById('ringtone');
+
+if(ringtone){
+ringtone.pause();
+ringtone.currentTime=0;
+}
+
+const el=document.getElementById('phoneResult');
+
+if(el){
+
+el.classList.remove('hidden');
+
+el.innerHTML='<br><br>⚠️ Вы перевели 30 000 000 рублей мошенникам<br><br>';
+
+}
+
+const n=document.getElementById('notify');
+
+if(n){
+
+n.innerHTML='📞 Вызов принят';
+n.classList.add('show');
+
+setTimeout(()=>{
+n.classList.remove('show');
+},2500);
+
+}
+
+};
+
+
+// ringtone before call slide
+let ringtoneStarted=false;
+
+window.addEventListener('scroll',()=>{
+
+const titles=[...document.querySelectorAll('.title')];
+
+const callTitle=titles.find(el=>el.textContent.includes('Срочный звонок'));
+
+if(callTitle && !ringtoneStarted){
+
+const rect=callTitle.getBoundingClientRect();
+
+if(rect.top < window.innerHeight*1.1){
+
+ringtoneStarted=true;
+
+const ringtone=document.getElementById('ringtone');
+
+if(ringtone){
+ringtone.currentTime=0;
+ringtone.play().catch(()=>{});
+}
+
+const n=document.getElementById('notify');
+
+if(n){
+
+n.innerHTML='📞 Входящий вызов от Шрека';
+n.classList.add('show');
+
+setTimeout(()=>{
+n.classList.remove('show');
+},4000);
+
+}
+
+}
+
+}
+
+});
+
+
+// stars
+const bg=document.createElement('div');
+bg.className='stars-bg';
+document.body.appendChild(bg);
+for(let i=0;i<80;i++){
+ const s=document.createElement('div');
+ s.className='star';
+ s.style.left=Math.random()*100+'vw';
+ s.style.top=Math.random()*100+'vh';
+ bg.appendChild(s);
+}
+})();
+</script>
+
+
+<script>
+let displayed=0,target=0,lastActive=1;
+function showNotify(t){
+ const n=document.getElementById('notify');
+ n.innerHTML=t;n.classList.add('show');
+ setTimeout(()=>n.classList.remove('show'),3000);
+}
+setInterval(()=>{
+ const cards=document.querySelectorAll('.card');
+ cards.forEach((c,i)=>{
+   const r=c.getBoundingClientRect();
+   if(r.top<window.innerHeight*0.65 && r.bottom>window.innerHeight*0.35){lastActive=i+1;}
+ });
+ target=Math.round((lastActive/(document.querySelectorAll('.card').length))*100);
+},150);
+
+setInterval(()=>{
+ if(displayed<target) displayed++;
+ if(displayed>target) displayed--;
+ const p=document.getElementById('babkaPercent');
+ const f=document.getElementById('progressFill');
+ const t=document.getElementById('babkaText');
+ if(p) p.textContent=displayed+'%';
+ if(f) f.style.width=displayed+'%';
+ if(t){
+   t.textContent=displayed<25?'Пока всё нормально':displayed<67?'Есть подозрения':displayed<100?'Точка невозврата':'Трансформация завершена';
+ }
+},30);
+
+window.phonePrank=function(){
+
+const ringtone=document.getElementById('ringtone');
+
+if(ringtone){
+ringtone.pause();
+ringtone.currentTime=0;
+}
+
+const el=document.getElementById('phoneResult');
+
+if(el){
+
+el.classList.remove('hidden');
+
+el.innerHTML='⚠️ Вы перевели 30 000 000 рублей мошенникам';
+
+}
+
+const n=document.getElementById('notify');
+
+if(n){
+
+n.innerHTML='📞 Вызов принят';
+n.classList.add('show');
+
+setTimeout(()=>{
+n.classList.remove('show');
+},2500);
+
+}
+
+};
+
+setTimeout(()=>{
+
+const n=document.getElementById('notify');
+const sms=document.getElementById('smsSound');
+const music=document.getElementById('music');
+
+if(n){
+
+n.innerHTML='🏆 Достижение получено: 15 лет';
+
+n.classList.add('show');
+
+if(music){
+music.volume=0.25;
+}
+
+if(sms){
+
+sms.currentTime=0;
+
+sms.play().catch(()=>{});
+
+sms.onended=()=>{
+
+if(music){
+music.volume=1;
+}
+
+};
+
+}
+
+setTimeout(()=>{
+n.classList.remove('show');
+},3500);
+
+}
+
+},700);
+</script>
+
+<section>
+
+<div class="card">
+
+<div class="title">
+🎂 С днём рождения, Марина!
+</div>
+
+<div class="text">
+
+Поздравляю с 15-летием!<br><br>
+
+15 лет — это когда ты уже достаточно взрослая,
+чтобы понимать мемы для взрослых,
+но ещё достаточно молодая,
+чтобы спать в странной позе и не просыпаться
+с больной спиной.<br><br>
+
+Желаю, чтобы все проблемы решались сами собой,
+телефон никогда не разряжался,
+а удачных фотографий было больше,
+чем неудачных.<br><br>
+
+Хорошего настроения,
+моря смеха и побольше счастливых моментов.<br><br>
+
+С праздником! 🎉
+
+<br><br>
+
+<div style="
+font-size:92px;
+font-weight:900;
+color:#fff;
+text-align:center;
+letter-spacing:10px;
+text-shadow:0 0 12px rgba(255,255,255,.85),0 0 32px rgba(255,255,255,.35);
+">
+КОНЕЦ
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+let endConfettiPlayed = false;
+
+window.addEventListener('scroll',()=>{
+
+const titles=[...document.querySelectorAll('.title')];
+
+const endSlide=titles.find(el=>
+el.textContent.includes('С днём рождения, Марина')
+);
+
+if(endSlide && !endConfettiPlayed){
+
+const rect=endSlide.getBoundingClientRect();
+
+if(rect.top < window.innerHeight*0.7){
+
+endConfettiPlayed=true;
+
+confetti({
+particleCount:250,
+spread:140,
+origin:{y:0.7}
+});
+
+setTimeout(()=>{
+confetti({
+particleCount:250,
+spread:160,
+origin:{y:0.5}
+});
+},700);
+
+setTimeout(()=>{
+confetti({
+particleCount:300,
+spread:180,
+origin:{y:0.6}
+});
+},1400);
+
+}
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
